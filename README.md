@@ -7,7 +7,10 @@ Separate, mobile-first admin console for DATAVERSE 2K26. It reuses the existing 
 - Admin login through the existing `POST /api/auth/admin/login` endpoint.
 - Session check and logout through existing authentication endpoints.
 - Same-origin server-side API proxy that forwards the existing HttpOnly session cookie and upstream Set-Cookie headers.
-- Registration dashboard with summary metrics, search, status filters and pagination.
+- Overview dashboard with registration summary metrics and a searchable registration preview.
+- Dedicated participant directory (deduplicated by mobile number) with search and CSV export.
+- Dedicated registrations page with status filtering and pagination.
+- Event settings page to open or close registration using the existing `events:manage` API permission.
 - Registration detail view with team members and contact information.
 - CSV export of the currently loaded registration page.
 - Responsive mobile navigation and dark event-operations UI.
