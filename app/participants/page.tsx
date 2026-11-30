@@ -5,7 +5,7 @@ import {Building2,ChevronDown,ChevronUp,Download,Mail,MapPin,Phone,RefreshCw,Sea
 import {AdminShell,adminApi} from "@/components/admin-shell";
 
 type Member={id:string;name:string;mobile:string;email:string;registerNumber?:string};
-type Contact={name:string;mobile:string;email:string}|null;
+type Contact={id:string;name:string;mobile:string;email:string}|null;
 type Registration={
   id:string;
   reference:string;
@@ -61,7 +61,7 @@ export default function ParticipantsPage(){
     ].join(" ").toLowerCase().includes(term));
   },[registrations,query]);
 
-  const participantCount=useMemo(()=>new Set(registrations.flatMap(team=>team.members.map(member=>member.mobile||member.id))).size,[registrations]);
+  const participantCount=useMemo(()=>new Set(registrations.flatMap(team=>team.members.map(member=>member.id))).size,[registrations]);
 
   function exportCsv(){
     const rows=[
@@ -143,7 +143,7 @@ export default function ParticipantsPage(){
             <div className="memberfield"><Phone/> {member.mobile||"Mobile not provided"}</div>
             <div className="memberfield"><Mail/> {member.email||"Email not provided"}</div>
             <div className="memberfield"><Building2/> {member.registerNumber||"Register number not provided"}</div>
-            {team.contact&&member.mobile===team.contact.mobile&&<span className="contacttag">REGISTRATION CONTACT</span>}
+            {team.contact&&member.id===team.contact.id&&<span className="contacttag">REGISTRATION CONTACT</span>}
           </article>)}
         </div>
       </section>)}
