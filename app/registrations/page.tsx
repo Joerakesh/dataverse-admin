@@ -1,6 +1,6 @@
 "use client";
 import {useEffect,useState} from "react";
-import {RefreshCw,Search,ArrowRight,Plus} from "lucide-react";
+import {RefreshCw,Search,Plus} from "lucide-react";
 import Link from "next/link";
 import {AdminShell,adminApi} from "@/components/admin-shell";
 type Reg={id:string;reference:string;eventName:string;college:string;city:string;department:string;teamSize:number;status:string;registrationSource?:"online"|"manual"|"onsite";createdAt:string;members:{id:string;name:string;mobile:string;email:string}[]};
