@@ -29,3 +29,30 @@
 .contacttag{display:inline-block;margin-top:12px;padding:5px 7px;border-radius:5px;background:#153329;color:#75e1b1;font:9px 'DM Mono';letter-spacing:.5px}
 @media(max-width:900px){.teammeta{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.teamdetails{padding:14px 10px}.teamdetailhead h3{font-size:17px}.teammeta{gap:7px}.teammeta>div{padding:10px}.teammeta b{font-size:11px}.membergrid{grid-template-columns:1fr}.contactbox{align-items:flex-start;flex-direction:column;gap:9px}}
+
+
+.coordinatorlayout{display:grid;grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);gap:16px;align-items:start}
+.coordinatorform{display:grid;gap:15px;margin-top:20px}
+.coordinatorform>label{display:grid;gap:8px;color:#aab2c4;font:10px 'DM Mono';letter-spacing:.7px}
+.coordinatorform input:not([type=checkbox]){width:100%;padding:12px;border:1px solid #30384a;border-radius:8px;background:#0d111b;color:#f3f4f8;font:13px 'DM Sans';outline:0}
+.coordinatorform input:focus{border-color:#8f80f8}
+.coordinatorform>label small{color:#8791a5;font:10px 'DM Sans';letter-spacing:0}
+.eventpicker{padding:13px;border:1px solid #30384a;border-radius:9px;background:#0d111b}
+.pickerhead{display:flex;justify-content:space-between;gap:10px;margin-bottom:10px;color:#9ca4b8;font:9px 'DM Mono';letter-spacing:.8px}
+.pickerhead span{color:#79e0b2}
+.eventchoice{display:flex;align-items:center;gap:10px;padding:10px 2px;border-top:1px solid #252c3d;cursor:pointer}
+.eventchoice input{accent-color:#62dfa9;width:15px;height:15px;flex:none}
+.eventchoice span{display:grid;gap:4px}
+.eventchoice b{font-size:12px;color:#e6e8f0}
+.eventchoice small{font-size:10px;color:#8e98ad}
+.createbutton{width:100%;padding:13px}
+.coordinatorcard{padding:15px 0;border-bottom:1px solid #252c3d}
+.coordinatoridentity{display:flex;align-items:center;gap:11px;min-width:0}
+.coordinatoridentity>div{display:grid;gap:5px;flex:1;min-width:0}
+.coordinatoridentity>div>b{font-size:13px}
+.coordinatoridentity>div>small{display:flex;align-items:center;gap:6px;color:#929bad;font-size:10px;overflow-wrap:anywhere}
+.coordinatoridentity>div>small svg{width:12px;height:12px;flex:none}
+.assignedlabel{margin:14px 0 8px;color:#8d96aa;font:9px 'DM Mono';letter-spacing:1px}
+.assignedtags{display:flex;flex-wrap:wrap;gap:6px}
+.assignedtags span{padding:6px 8px;border:1px solid #30384a;border-radius:6px;background:#171d2a;color:#c1c7d5;font-size:10px}
+@media(max-width:900px){.coordinatorlayout{grid-template-columns:1fr}}
