@@ -1,6 +1,6 @@
 "use client";
 
-import {useEffect,useMemo,useState} from "react";
+import {useEffect,useMemo,useState,type FormEvent} from "react";
 import Link from "next/link";
 import {ArrowLeft,CheckCircle2,LoaderCircle,Plus,Trash2,UserPlus,Users,ClipboardCheck} from "lucide-react";
 import {AdminShell,adminApi} from "@/components/admin-shell";
@@ -62,7 +62,7 @@ export default function NewRegistrationPage(){
     setMembers(current=>current.filter((_,i)=>i!==index));
   }
 
-  async function submit(event:React.FormEvent<HTMLFormElement>){
+  async function submit(event:FormEvent<HTMLFormElement>){
     event.preventDefault();
     if(!selectedEvent)return;
     setBusy(true);setError("");setSuccess(null);
